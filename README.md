@@ -24,7 +24,7 @@
 
 <div align="center">
 
-**🥚 Accountant** ➜ **🐣 Data & BI Analyst** ➜ **🐉 Software Engineer + AI**
+**Accountant** ➜ **Data & BI Analyst** ➜ **Software Engineer + AI**
 
 *What? Yanca is evolving!*
 
